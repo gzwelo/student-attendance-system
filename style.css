@@ -1,0 +1,456 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #000000;
+}
+
+button, input {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #000000;
+}
+
+button {
+    padding: 8px 14px;
+    border: 1px solid #000000;
+    border-radius: 0;
+    background-color: #efefef;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+.primaryBtn {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.primaryBtn:hover {
+    background-color: #333333;
+}
+
+input {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #000000;
+    border-radius: 0;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+.hidden,
+#loginPage.hidden,
+#mainPage.hidden,
+.modalBg.hidden {
+    display: none;
+}
+
+.box {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #000000;
+    box-shadow: 3px 3px 0 #d0d0d0;
+}
+
+/* Login */
+#loginPage {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.loginBox {
+    width: 350px;
+    max-width: 100%;
+}
+
+.loginBox h1 {
+    font-size: 24px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #000000;
+}
+
+.loginBox button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.note {
+    font-size: 12px;
+    margin-top: 14px;
+    margin-bottom: 0;
+}
+
+.error {
+    font-size: 14px;
+    min-height: 18px;
+    margin-top: 8px;
+}
+
+/* Top nav */
+.topnav {
+    background-color: #ffffff;
+    border-bottom: 1px solid #000000;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.navLeft {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.navLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.navLinks button {
+    background-color: #ffffff;
+}
+
+.navLinks button.active {
+    background-color: #000000;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+main {
+    padding: 28px 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pageHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.pageHeader h2 {
+    margin-bottom: 0;
+}
+
+/* Dashboard table */
+#dashboardDate {
+    margin: 0 0 14px;
+    font-size: 14px;
+}
+
+.dashTable {
+    width: 360px;
+    max-width: 100%;
+    box-shadow: 3px 3px 0 #d0d0d0;
+}
+
+.dashTable th:last-child,
+.dashTable td:last-child {
+    text-align: right;
+    font-weight: bold;
+    width: 80px;
+}
+
+/* Seat plan */
+.seatLegend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 14px;
+    font-size: 14px;
+}
+
+.seatLegend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #000000;
+}
+
+.dotPresent { background-color: #4caf50; }
+.dotLate { background-color: #ffca28; }
+.dotAbsent { background-color: #ef5350; }
+.dotUnmarked { background-color: #bdbdbd; }
+.dotEmpty { background-color: #efefef; }
+
+.seatMapBox {
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    box-shadow: 3px 3px 0 #d0d0d0;
+}
+
+.seatMapScroll {
+    overflow: auto;
+    padding: 24px 35px 35px;
+    background-color: #fafafa;
+}
+
+.frontBanner {
+    width: 55%;
+    min-width: 240px;
+    margin: 0 auto 38px;
+    padding: 6px 10px;
+    background-color: #e6e6e6;
+    border: 1px solid #000000;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#seatGrid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 540px;
+}
+
+.seatRow {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.rowLabel {
+    width: 22px;
+    height: 22px;
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.seatGroup {
+    display: flex;
+    gap: 6px;
+}
+
+.seatWrap {
+    position: relative;
+}
+
+.seat {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: 1px solid #000000;
+}
+
+.seatEmpty {
+    background-color: #efefef;
+    cursor: default;
+}
+
+.seatEmpty:hover {
+    background-color: #efefef;
+}
+
+.seatUnmarked { background-color: #bdbdbd; }
+.seatPresent { background-color: #4caf50; }
+.seatLate { background-color: #ffca28; }
+.seatAbsent { background-color: #ef5350; }
+
+/* Hover info box sa ibabaw ng upuan */
+.seatHover {
+    display: none;
+    position: absolute;
+    bottom: 33px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    box-shadow: 2px 2px 0 #000000;
+    padding: 7px 10px;
+    font-size: 12px;
+    line-height: 1.4;
+    white-space: nowrap;
+    z-index: 20;
+}
+
+.seatWrap:hover .seatHover {
+    display: block;
+}
+
+/* Tables */
+.tableBox {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #000000;
+}
+
+th, td {
+    padding: 10px 14px;
+    border: 1px solid #000000;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th {
+    background-color: #efefef;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.smallButton {
+    padding: 5px 10px;
+    margin-right: 4px;
+    font-size: 13px;
+}
+
+/* Attendance page */
+.dateArea {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.dateArea div {
+    width: 200px;
+}
+
+.dateArea label {
+    margin-top: 0;
+}
+
+#attendanceNote {
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.statusButton {
+    background-color: #ffffff;
+    padding: 6px 10px;
+    margin-right: 4px;
+}
+
+.statusButton.selectedPresent {
+    background-color: #c8e6c9;
+    font-weight: bold;
+}
+
+.statusButton.selectedLate {
+    background-color: #fff3cd;
+    font-weight: bold;
+}
+
+.statusButton.selectedAbsent {
+    background-color: #f8d7da;
+    font-weight: bold;
+}
+
+.saveArea {
+    text-align: right;
+    margin-top: 15px;
+}
+
+/* Modals */
+.modalBg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0006;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    box-sizing: border-box;
+    z-index: 30;
+}
+
+.modalBox {
+    width: 400px;
+    max-width: 100%;
+    box-shadow: 4px 4px 0 #000000;
+}
+
+.modalBox h2 {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #000000;
+    margin-bottom: 14px;
+}
+
+.modalButtons {
+    text-align: right;
+    margin-top: 18px;
+}
+
+.seatActionArea {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid #000000;
+}
+
+.modalFooterRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #000000;
+}
+
+@media (max-width: 650px) {
+    .topnav {
+        padding: 12px 15px;
+    }
+
+    main {
+        padding: 16px 15px;
+    }
+
+    .pageHeader {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+}
